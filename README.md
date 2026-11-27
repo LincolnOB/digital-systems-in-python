@@ -1,4 +1,4 @@
-# digital-systems-in-python
+# Digital-systems-in-python
 Python implementation of digital logic circuits, progressing towards CPU design
 Digital Systems Design Using Python
 
@@ -12,17 +12,17 @@ Digital Systems Design Using Python
 
 ## Modules
 ## 1.Logic Gates
-  AND
-  OR
-  NOT
-  NAND
-  NOR
-  XOR
-  XNOR
+ -AND
+ -OR
+ -NOT
+ -NAND
+ -NOR
+ -XOR
+ -XNOR
 
 ## 2.Arithmetic Circuits
-  Half Adder
-  Full Adder
+ -Half Adder
+ -Full Adder
 
 ## 3. Multiplexers and Demultiplexers
 - 2:1 Multiplexer
