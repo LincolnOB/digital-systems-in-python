@@ -41,11 +41,20 @@ Digital Systems Design Using Python
 
 ## 6. Decoders
 - 2-to-4 Decoder
+  
+## 7. Incrementers and Decrementers
+-Nbit Incrementer
+-Nbit Decrementer
+
+## Shifters
+-Nbit Logical Left Shifter(LSL)
+-Nbit Logical Right Shifter(LSR)
+-Carry-out support for both shifters
 
 # Verification and Testing
 
 The implemented circuits have been tested using truth tables to verify their outputs.
-The N-bit Adder and Subtractor have been tested with both 4-bit and 8-bit inputs.
+
 
 Successfully tested:
 - Multiplexers
@@ -55,15 +64,17 @@ Successfully tested:
 - 2-to-4 Decoder
 - N-bit Ripple Carry Adder
 - N-bit Subtractor
+- Shifters
+- Incrementers and Decrementers
 
 # Upcoming Projects
 
-- N-bit Incrementer and Decrementer
-- Shifters
 - Arithmetic Logic Unit (ALU)
 - Sequential Logic Circuits
 - Registers and Counters
-- CPU Architecture and Design
+- Memory Units
+- Control Unit
+- 8-bit CPU
 
 # Language
  Python
@@ -72,6 +83,8 @@ Successfully tested:
  Lincoln Otchere-Boadu
 
 # Vision
- To develop a deep understanding of digital hardware design
- and eventually progress towards designing custom processors
- and integrated circuits
+ To develop a strong foundation in digital systems, computer architecture 
+ and semiconductor design with a long-term focus on analog 
+ and mixed-signal integrated circuit design
+
+ ## Building today. Designing the chips of tomorrow 
