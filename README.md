@@ -23,6 +23,8 @@ Digital Systems Design Using Python
 ## 2.Arithmetic Circuits
  -Half Adder
  -Full Adder
+ -N-bit Ripple Carry Adder
+ -N-bit Subtractor using Two's Complement
 
 ## 3. Multiplexers and Demultiplexers
 - 2:1 Multiplexer
@@ -43,6 +45,7 @@ Digital Systems Design Using Python
 # Verification and Testing
 
 The implemented circuits have been tested using truth tables to verify their outputs.
+The N-bit Adder and Subtractor have been tested with both 4-bit and 8-bit inputs.
 
 Successfully tested:
 - Multiplexers
@@ -50,13 +53,13 @@ Successfully tested:
 - Comparators
 - 4-to-2 Encoder
 - 2-to-4 Decoder
+- N-bit Ripple Carry Adder
+- N-bit Subtractor
 
 # Upcoming Projects
 
-- 8-to-3 Encoder
-- 16-to-4 Encoder
-- N-bit Ripple Carry Adder
-- N-bit Subtractor
+- N-bit Incrementer and Decrementer
+- Shifters
 - Arithmetic Logic Unit (ALU)
 - Sequential Logic Circuits
 - Registers and Counters
