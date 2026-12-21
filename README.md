@@ -12,44 +12,60 @@ Digital Systems Design Using Python
 
 ## Modules
 ## 1.Logic Gates
- -AND
- -OR
- -NOT
- -NAND
- -NOR
- -XOR
- -XNOR
+- AND
+- OR
+- NOT
+- NAND
+- NOR
+- XOR
+- XNOR
 
 ## 2.Arithmetic Circuits
- -Half Adder
- -Full Adder
- -N-bit Ripple Carry Adder
- -N-bit Subtractor using Two's Complement
+- Half Adder
+- Full adder
+- N-bit Ripple Carry adder
+- Subtractor with Two's complement
 
-## 3. Multiplexers and Demultiplexers
+## 3. Multiplexers(MUX)
 - 2:1 Multiplexer
 - 4:1 Multiplexer
 - 8:1 Multiplexer
+
+## 4. Demultiplexer(DEMUX)
 - 1:4 Demultiplexer
 
-## 4. Comparators
+## 5. Comparators
 - 1-bit Comparator
 - 4-bit Comparator
 
-## 5. Encoders
+## 6. Encoders
 - 4-to-2 Encoder
 
-## 6. Decoders
+## 7. Decoders
 - 2-to-4 Decoder
   
-## 7. Incrementers and Decrementers
--Nbit Incrementer
--Nbit Decrementer
+## 8. Incrementers and Decrementers
+- Nbit-incrementer
+- Nbit-decrementer
 
-## Shifters
--Nbit Logical Left Shifter(LSL)
--Nbit Logical Right Shifter(LSR)
--Carry-out support for both shifters
+## 9. Shifters
+- Nbit Logical Left Shifter(LSL
+- Nbit Logical Right Shifter(LSR)
+- Carry-out support for both shifters
+
+## 10. Arithmetic Logic Unit
+- N-bit ALU
+- Addition
+- Subtraction
+- AND
+- OR
+- NOT
+- XOR
+- Logical Left Shift
+- Logical Right Shift
+- Opcode-based operation selection
+- Carry-out support
+
 
 # Verification and Testing
 
@@ -66,13 +82,15 @@ Successfully tested:
 - N-bit Subtractor
 - Shifters
 - Incrementers and Decrementers
+- N-bit logic gates
+- Arithmetic Logic Unit
+  
 
 # Upcoming Projects
-
-- Arithmetic Logic Unit (ALU)
 - Sequential Logic Circuits
 - Registers and Counters
 - Memory Units
+- Register File
 - Control Unit
 - 8-bit CPU
 
